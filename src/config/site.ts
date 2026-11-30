@@ -524,61 +524,64 @@ const pricing = {
 		// 		external: true
 		// 	},
 		// },
-		{
-			id: 'business',
-			name: {
-				en: 'Business',
-				'zh-cn': '商业版',
-				'zh-hk': '商業版',
-				'zh-tw': '商業版',
-			},
-			description: {
-				en: 'Built for growing teams that need scale, performance, and dedicated support.',
-				'zh-cn': '专为追求规模化、高性能与专属支持的成长型团队打造。',
-				'zh-hk': '專為追求規模化、高效能與專屬支援的成長型團隊打造。',
-				'zh-tw': '專為追求規模化、高效能與專屬支援的成長型團隊打造。',
-			},
-			price: { en: 'US $1599', 'zh-cn': 'US $1599', 'zh-hk': 'US $1599', 'zh-tw': 'US $1599' },
-			priceNote: { en: 'per month', 'zh-cn': '/ 每月', 'zh-hk': '/ 月', 'zh-tw': '/ 月' },
-			badge: {
-				en: 'Recommended',
-				'zh-cn': '推荐',
-				'zh-hk': '推薦',
-				'zh-tw': '推薦',
-			},
-			highlight: true,
-			features: [
-				{
-					en: 'Everything in Start Up',
-					'zh-cn': '包含初创版全部功能',
-					'zh-hk': '包含初創版全部功能',
-					'zh-tw': '包含新創版全部功能',
-				},
-				{
-					en: 'Up to 500 members',
-					'zh-cn': '最多 500 名成员',
-					'zh-hk': '最多 500 名成員',
-					'zh-tw': '最多 500 名成員',
-				},
-				{
-					en: 'Dedicated technical support contact, with priority email and live chat response within 12 hours',
-					'zh-cn': '配备专属技术支持人员，邮件与官网 Live Chat 优先响应（1 小时内）',
-					'zh-hk': '配備專屬技術支援人員，電郵與官網 Live Chat 優先回應（1 小時內）',
-					'zh-tw': '配備專屬技術支援人員，電郵與官網 Live Chat 優先回應（1 小時內）',
-				},
-				{
-					en: 'Includes monthly renewable software licenses',
-					'zh-cn': '将交付可按月续期的软件许可',
-					'zh-hk': '將交付可按月續期的軟件許可',
-					'zh-tw': '將交付可按月續期的軟體許可',
-				}
-			],
-			cta: {
-				label: { en: 'Subscribe now', 'zh-cn': '立即订阅', 'zh-hk': '立即订阅', 'zh-tw': '立即订阅' },
-				href: 'https://buy.stripe.com/test_14A14o2ef7lP4Ev27a8EM00',
-				external: true
-			},
-		},
+		// {
+		// 	id: 'business',
+		// 	name: {
+		// 		en: 'Business',
+		// 		'zh-cn': '商业版',
+		// 		'zh-hk': '商業版',
+		// 		'zh-tw': '商業版',
+		// 	},
+		// 	description: {
+		// 		en: 'Built for growing teams that need scale, performance, and dedicated support.',
+		// 		'zh-cn': '专为追求规模化、高性能与专属支持的成长型团队打造。',
+		// 		'zh-hk': '專為追求規模化、高效能與專屬支援的成長型團隊打造。',
+		// 		'zh-tw': '專為追求規模化、高效能與專屬支援的成長型團隊打造。',
+		// 	},
+		// 	price: { en: 'US $1599', 'zh-cn': 'US $1599', 'zh-hk': 'US $1599', 'zh-tw': 'US $1599' },
+		// 	priceNote: { en: 'per month', 'zh-cn': '/ 每月', 'zh-hk': '/ 月', 'zh-tw': '/ 月' },
+		// 	badge: {
+		// 		en: 'Recommended',
+		// 		'zh-cn': '推荐',
+		// 		'zh-hk': '推薦',
+		// 		'zh-tw': '推薦',
+		// 	},
+		// 	highlight: true,
+		// 	features: [
+		// 		{
+		// 			en: 'Everything in Start Up',
+		// 			'zh-cn': '包含初创版全部功能',
+		// 			'zh-hk': '包含初創版全部功能',
+		// 			'zh-tw': '包含新創版全部功能',
+		// 		},
+		// 		{
+		// 			en: 'Up to 500 members',
+		// 			'zh-cn': '最多 500 名成员',
+		// 			'zh-hk': '最多 500 名成員',
+		// 			'zh-tw': '最多 500 名成員',
+		// 		},
+		// 		{
+		// 			en: 'Dedicated technical support contact, with priority email and live chat response within 12 hours',
+		// 			'zh-cn': '配备专属技术支持人员，邮件与官网 Live Chat 优先响应（1 小时内）',
+		// 			'zh-hk': '配備專屬技術支援人員，電郵與官網 Live Chat 優先回應（1 小時內）',
+		// 			'zh-tw': '配備專屬技術支援人員，電郵與官網 Live Chat 優先回應（1 小時內）',
+		// 		},
+		// 		{
+		// 			en: 'Includes monthly renewable software licenses',
+		// 			'zh-cn': '将交付可按月续期的软件许可',
+		// 			'zh-hk': '將交付可按月續期的軟件許可',
+		// 			'zh-tw': '將交付可按月續期的軟體許可',
+		// 		}
+		// 	],
+		// 	cta: {
+		// 		label: { en: 'Coming soon', 'zh-cn': '即将推出', 'zh-hk': '即將推出', 'zh-tw': '即將推出' },
+		// 		// label: { en: 'Subscribe now', 'zh-cn': '立即订阅', 'zh-hk': '立即订阅', 'zh-tw': '立即订阅' },
+		// 		// href: 'https://buy.stripe.com/test_14A14o2ef7lP4Ev27a8EM00',
+		// 		href: '#contact',
+		// 		// external: true
+		// 		external: false
+		// 	},
+		// },
 		{
 			id: 'enterprise',
 			name: {
@@ -822,6 +825,24 @@ const contact = {
 					external: true,
 				},
 			],
+		},
+		{
+			id: 'about',
+			icon: 'information',
+			title: { en: 'About Us', 'zh-cn': '关于我们', 'zh-hk': '關於我們', 'zh-tw': '關於我們' },
+			description: {
+				en: 'Learn about the BeaComm development team and company information.',
+				'zh-cn': '了解 BeaComm 开发团队及公司介绍。',
+				'zh-hk': '瞭解 BeaComm 開發團隊及公司介紹。',
+				'zh-tw': '瞭解 BeaComm 開發團隊及公司介紹。',
+			},
+			links: [
+				{
+					label: { en: 'Learn more', 'zh-cn': '了解更多', 'zh-hk': '瞭解更多', 'zh-tw': '瞭解更多' },
+					href: '/about/',
+					// external: true,
+				},
+			],
 		}
 
 	] satisfies ContactCard[],
@@ -844,10 +865,10 @@ const seo = {
 	ogImageHeight: 630,
 	twitterHandle: '',
 	keywords: {
-		en: 'BeaComm, chat server, self-hosted chat, team messaging, real-time chat, bonchat',
-		'zh-cn': 'BeaComm, 聊天服务器, 自托管聊天, 团队通讯, 即时通讯, bonchat',
-		'zh-hk': 'BeaComm, 聊天伺服器, 自託管聊天, 團隊通訊, 即時通訊, bonchat',
-		'zh-tw': 'BeaComm, 聊天伺服器, 自架聊天, 團隊通訊, 即時通訊, bonchat',
+		en: 'BeaComm, chat server, self-hosted chat, team messaging, real-time chat, im, chatapp',
+		'zh-cn': 'BeaComm, 聊天服务器, 自托管聊天, 团队通讯, 即时通讯, im, chatapp',
+		'zh-hk': 'BeaComm, 聊天伺服器, 自託管聊天, 團隊通訊, 即時通訊, im, chatapp',
+		'zh-tw': 'BeaComm, 聊天伺服器, 自架聊天, 團隊通訊, 即時通訊, im, chatapp',
 	},
 	googleSiteVerification: '',
 	bingSiteVerification: '',
@@ -974,10 +995,10 @@ const footer = {
 	},
 
 	copyright: {
-		en: '© {year} BeaComm Team & HK General IM Tech Ltd. All rights reserved.',
-		'zh-cn': '© {year} BeaComm 团队及香港通用即通科技有限公司 · 保留所有权利',
-		'zh-hk': '© {year} BeaComm 團隊及香港通用即通科技有限公司 . 保留所有權利',
-		'zh-tw': '© {year} BeaComm 團隊及香港通用即通科技有限公司 · 保留所有權利',
+		en: '© {year} BeaComm Team & Hong Kong General IM Technology Limited. All Rights Reserved.',
+		'zh-cn': '© {year} BeaComm 团队 及 香港通用即通科技有限公司 · 保留所有权利',
+		'zh-hk': '© {year} BeaComm 團隊 及 香港通用即通科技有限公司 . 保留所有權利',
+		'zh-tw': '© {year} BeaComm 團隊 及 香港通用即通科技有限公司 · 保留所有權利',
 	},
 };
 

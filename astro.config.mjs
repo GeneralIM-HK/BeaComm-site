@@ -34,8 +34,8 @@ export default defineConfig({
 			logo: { src: './src/assets/logo.svg', alt: 'BeaComm logo' },
 			favicon: '/favicon.ico',
 			social: [
-				// { icon: 'github', label: 'GitHub', href: 'https://github.com/withastro/starlight' },
-				// { icon: 'x.com', label: 'GitHub', href: 'https://github.com/withastro/starlight' },
+				{ icon: 'github', label: 'GitHub', href: 'https://github.com/GeneralIM-HK' },
+				{ icon: 'whatsApp', label: 'WhatsApp', href: 'https://wa.me/message/MOZY23T6IMXGD1' },
 				{ icon: 'email', label: 'Email', href: 'mailto:support@beacomm.chat' },
 				{ icon: 'comment', label: 'Livechat', href: 'https://tawk.to/chat/6ade0c6da136913473132020/1k5pm13v5?layout=modern' }
 			],
@@ -132,6 +132,21 @@ export default defineConfig({
 							slug: 'legal/guidelines-for-law-enforcement',
 							translations: { 'zh-CN': '执法部门指引', 'zh-HK': '執法部門指引', 'zh-TW': '執法部門指引' },
 						},
+					],
+				},
+				{
+					label: 'About',
+					translations: { 'zh-CN': '关于', 'zh-HK': '關於', 'zh-TW': '關於' },
+					// items: [{ autogenerate: { directory: 'legal' } }],
+					items: [
+						// Each item here is one entry in the navigation menu.
+						// label 为默认（英文）文案，translations 按各语言 lang 码提供对应标签；
+						// Reference 组使用 autogenerate，自动采用各语言页面的 frontmatter title。
+						{
+							label: 'About Us',
+							slug: 'about',
+							translations: { 'zh-CN': '关于我们', 'zh-HK': '關於我們', 'zh-TW': '關於我們' },
+						}
 					],
 				}
 			],
