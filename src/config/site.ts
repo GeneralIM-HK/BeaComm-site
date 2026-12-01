@@ -701,11 +701,11 @@ const downloads = {
 			sub: { en: 'Requires Android 10+', 'zh-cn': '需要 Android 10 及以上', 'zh-hk': '需要 Android 10 或以上', 'zh-tw': '需要 Android 10 以上' },
 			links: [
 				{
-					// label: { en: 'Google Play', 'zh-cn': 'Google Play', 'zh-hk': 'Google Play', 'zh-tw': 'Google Play' },
-					label: { en: 'Coming Soon to the Google Play', 'zh-cn': '即将上线 Google Play', 'zh-hk': '即將登陸 Google Play', 'zh-tw': '即將在 Google Play 登場' },
-					// href: 'https://play.google.com/',
-					href: '/#download',
-					// external: true,
+					label: { en: 'Google Play', 'zh-cn': 'Google Play', 'zh-hk': 'Google Play', 'zh-tw': 'Google Play' },
+					// label: { en: 'Coming Soon to the Google Play', 'zh-cn': '即将上线 Google Play', 'zh-hk': '即將登陸 Google Play', 'zh-tw': '即將在 Google Play 登場' },
+					href: 'https://play.google.com/store/apps/details?id=com.generalim.beacomm',
+					// href: '/#download',
+					external: true,
 				},
 				{
 					label: { en: 'Download APK', 'zh-cn': '下载 APK', 'zh-hk': '下載 APK', 'zh-tw': '下載 APK' },
@@ -739,7 +739,7 @@ const downloads = {
 			links: [
 				{
 					// label: { en: 'Apple silicon', 'zh-cn': 'Apple 芯片', 'zh-hk': 'Apple 晶片', 'zh-tw': 'Apple 晶片' },
-					label: { en: 'Coming Soon to the App Store', 'zh-cn': '即将上线 App Store', 'zh-hk': '即將登陸 App Store', 'zh-tw': '即將在 App Store 登場' },
+					label: { en: 'Coming Soon to the Mac App Store', 'zh-cn': '即将上线 Mac App Store', 'zh-hk': '即將登陸 Mac App Store', 'zh-tw': '即將在 Mac App Store 登場' },
 					// href: '/downloads/BeaComm-macos-arm64.dmg',
 					href: '/#download',
 				},
