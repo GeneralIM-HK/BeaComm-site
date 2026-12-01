@@ -3,7 +3,7 @@ title: About Us
 description: about us
 ---
 
-The BeaComm team (a subsidiary of Hong Kong General Instant Communication Technology Co., Ltd.) is a software company dedicated to the R&D of instant messaging (IM) technologies and products. Starting from a 'garage,' we have spent years refining our expertise in the IM field, committed to breaking down the technical barriers of private communication and providing accessible, easy-to-use self-hosted IM solutions for businesses and individuals alike.
+The BeaComm team (from Hong Kong General IM Technology Limited) is a software company dedicated to the R&D of instant messaging (IM) technologies and products. Starting from a 'garage,' we have spent years refining our expertise in the IM field, committed to breaking down the technical barriers of private communication and providing accessible, easy-to-use self-hosted IM solutions for businesses and individuals alike.
 
 After years of meticulous development, multiple rounds of beta testing, feedback, and continuous iteration within our tech enthusiast community, we have now officially launched our mature and stable commercial release.
 
