@@ -28,11 +28,14 @@ export default defineConfig({
 			// 站点标题：显示在顶部导航栏，并作为各页 <title> 的尾缀。
 			// Beta 标识由各页面 frontmatter 的 title（纯文本）与 hero.title（<sup> 上标）分别承担。
 			title: 'BeaComm (Beta)',
+			
 			description: 'One line of code to start your own chat server',
 			
 			// Logo shown next to the site title in the header. Replace this file to change it.
 			logo: { src: './src/assets/logo.svg', alt: 'BeaComm logo' },
+			
 			favicon: '/favicon.ico',
+			
 			social: [
 				{ icon: 'github', label: 'GitHub', href: 'https://github.com/GeneralIM-HK' },
 				{ icon: 'whatsApp', label: 'WhatsApp', href: 'https://wa.me/message/MOZY23T6IMXGD1' },

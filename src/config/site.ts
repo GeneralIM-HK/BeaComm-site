@@ -709,7 +709,7 @@ const downloads = {
 				},
 				{
 					label: { en: 'Download APK', 'zh-cn': '下载 APK', 'zh-hk': '下載 APK', 'zh-tw': '下載 APK' },
-					href: 'https://file.beacomm.chat/android/beacomm-android-latest.apk',
+					href: 'https://file.beacomm.chat/android/BeaComm-android-latest.apk',
 				},
 			],
 		},
@@ -738,15 +738,14 @@ const downloads = {
 			sub: { en: 'Requires macOS 12+', 'zh-cn': '需要 macOS 12 及以上', 'zh-hk': '需要 macOS 12 或以上', 'zh-tw': '需要 macOS 12 以上' },
 			links: [
 				{
-					// label: { en: 'Apple silicon', 'zh-cn': 'Apple 芯片', 'zh-hk': 'Apple 晶片', 'zh-tw': 'Apple 晶片' },
-					label: { en: 'Coming Soon to the Mac App Store', 'zh-cn': '即将上线 Mac App Store', 'zh-hk': '即將登陸 Mac App Store', 'zh-tw': '即將在 Mac App Store 登場' },
-					// href: '/downloads/BeaComm-macos-arm64.dmg',
-					href: '/#download',
+					label: { en: 'Apple Silicon', 'zh-cn': 'Apple 芯片', 'zh-hk': 'Apple 晶片', 'zh-tw': 'Apple 晶片' },
+					// label: { en: 'Coming Soon to the Mac App Store', 'zh-cn': '即将上线 Mac App Store', 'zh-hk': '即將登陸 Mac App Store', 'zh-tw': '即將在 Mac App Store 登場' },
+					href: 'https://file.beacomm.chat/mac/BeaComm-apple-silicon.dmg',
 				},
-				// {
-				// 	label: { en: 'Intel chip', 'zh-cn': 'Intel 芯片', 'zh-hk': 'Intel 晶片', 'zh-tw': 'Intel 晶片' },
-				// 	href: '/downloads/BeaComm-macos-x64.dmg',
-				// },
+				{
+					label: { en: 'Intel chip', 'zh-cn': 'Intel 芯片', 'zh-hk': 'Intel 晶片', 'zh-tw': 'Intel 晶片' },
+					href: 'https://file.beacomm.chat/mac/BeaComm-intel.dmg',
+				},
 			],
 		},
 		// 需要更多下载入口（如 Linux）时，继续向 items 添加对象即可；
